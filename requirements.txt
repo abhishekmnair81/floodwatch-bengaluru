@@ -1,0 +1,39 @@
+# Core
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
+tqdm
+jupyter
+
+# Data collection and cleaning
+yt-dlp
+opencv-python
+imagehash
+kaggle
+roboflow
+
+# Deep learning
+torch
+torchvision
+ultralytics
+segmentation-models-pytorch
+albumentations
+grad-cam
+
+# Rainfall forecast (optional)
+xgboost
+statsmodels
+
+# Backend and app
+fastapi
+uvicorn
+python-multipart
+sqlalchemy
+streamlit
+folium
+streamlit-folium
+
+# Testing
+pytest
