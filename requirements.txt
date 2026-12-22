@@ -6,6 +6,7 @@ scikit-learn
 pillow
 tqdm
 jupyter
+transformers
 
 # Data collection and cleaning
 yt-dlp
