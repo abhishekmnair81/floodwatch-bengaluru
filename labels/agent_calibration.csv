@@ -1,0 +1,181 @@
+split,file,label,confidence,reason
+train,YB-0SPQqn_Y_0045.jpg,discard,3,news studio split-screen with anchor and reporter
+train,YB-0SPQqn_Y_0061.jpg,discard,3,reporter talking head blocking flooded road view
+train,yK47QAp654I_0024.jpg,discard,2,"no vehicle or curb depth reference, dark water under flyover"
+train,Agq5MgMw6S0_0110.jpg,discard,2,"heavy TV graphic frame, no vehicle depth reference"
+train,z1KA3vMGxaw_0074.jpg,unsafe,2,deep water churning across lane next to moving two-wheeler
+train,o7EfokEbYTE_0011.jpg,unsafe,3,submerged tractor and people knee-deep in flooded underpass
+train,U34WQ_MFXl0_0112.jpg,discard,2,"people behind fence, no vehicle depth reference in water"
+train,ZNuM5y3eQsI_0050.jpg,safe,2,pedestrian underpass walkway with puddle and bricks above water
+train,wleotNBEVQ8_0119.jpg,unsafe,2,fast-flowing muddy water crossing road around pedestrians
+train,BcxN7t8HV90_0060.jpg,safe,2,wet road behind fence with traffic moving and no standing flood
+train,w3nECpqUbkE_0036.jpg,unsafe,2,deep rippling floodwater up to concrete slabs under flyover
+train,w3nECpqUbkE_0035.jpg,unsafe,2,deep rippling floodwater up to concrete slabs under flyover
+train,cZ_Mc-ZH_HY_0030.jpg,risky,2,autos moving through standing water covering lane and lower tyres
+train,_uOIZ8MroTo_0011.jpg,risky,2,two-wheelers and cars moving in water covering lower tyres
+train,4iFLYDt98MA_0063.jpg,discard,2,heavy TV text panel covering half of frame
+train,U34WQ_MFXl0_0077.jpg,discard,2,wide flooded road with no close vehicle depth reference
+train,95N74K07Nao_0099.jpg,risky,3,truck and bus moving with water covering lower half of tyres
+train,BcxN7t8HV90_0026.jpg,unsafe,2,water reaches bumper of blue parked car and covers tyres
+train,eyoCUFw67oU_0015.jpg,discard,3,"dark night close-up of rippling water only, no depth reference"
+train,wleotNBEVQ8_0102.jpg,discard,2,"muddy water next to pipes and trees, no vehicle reference"
+train,95N74K07Nao_0103.jpg,risky,2,bus and auto moving through water covering lower tyres
+train,1D1vvrrmBc4_0017.jpg,unsafe,3,white car deeply submerged above wheels and bumper
+train,wleotNBEVQ8_0019.jpg,unsafe,2,fast-flowing deep muddy water crossing road with waves
+train,hBe607nusRM_0054.jpg,discard,3,"rescue ladder at concrete wall, no road water visible"
+train,hBe607nusRM_0062.jpg,discard,3,"rescue ladder at concrete wall, no road water visible"
+train,-PrR9GypLTE_0107.jpg,discard,3,"indoor flooded bathroom sink, not a road-level scene"
+train,9-InMauhLnk_0054.jpg,unsafe,3,submerged car roof visible in deeply flooded underpass
+train,95N74K07Nao_0044.jpg,risky,2,two-wheelers and van moving through water covering lower tyres
+train,wleotNBEVQ8_0112.jpg,risky,2,scooter riding through muddy water covering lower tyres
+train,PX0rEqRxbjU_0014.jpg,risky,2,"car driving through standing water in underpass, lower tyres wet"
+train,w3nECpqUbkE_0018.jpg,unsafe,2,deep rippling water crossing wide lane under flyover
+train,Agq5MgMw6S0_0180.jpg,unsafe,2,two buses deeply submerged in flooded underpass behind TV banner
+train,95N74K07Nao_0037.jpg,risky,3,scooters and silver car driving with lower tyres underwater
+train,YB-0SPQqn_Y_0171.jpg,discard,2,reporter talking head in foreground dominates flooded street
+train,ap9PQQgQ4Jk_0087.jpg,discard,2,"indoor flooded parking garage, not a road scene"
+train,4iFLYDt98MA_0154.jpg,discard,2,"heavy TV text panel covering half frame, small flood view"
+train,Agq5MgMw6S0_0192.jpg,discard,2,"heavy TV graphic frame, no vehicle depth reference"
+train,8uaRKqAhOhc_0111.jpg,unsafe,3,JCB loader in deep brown floodwater up to wheel hubs
+train,ap9PQQgQ4Jk_0043.jpg,discard,2,"distant white car only, no clear foreground depth reference"
+train,w3nECpqUbkE_0014.jpg,unsafe,1,"wide rippling water across road, people at far edge only"
+train,4iFLYDt98MA_0071.jpg,discard,2,heavy TV text panel covering half frame
+train,ap9PQQgQ4Jk_0059.jpg,discard,2,indoor flooded parking garage with motion blur
+train,wleotNBEVQ8_0071.jpg,safe,2,crowd on wet road surface with splashing water edge only
+train,eyoCUFw67oU_0028.jpg,unsafe,2,white van tyre over half submerged in churning floodwater
+train,BcxN7t8HV90_0000.jpg,discard,3,"stormwater drain canal behind fence, not a road"
+train,BcxN7t8HV90_0058.jpg,safe,2,"wet road with moving cars behind fence, no standing flood"
+train,8uaRKqAhOhc_0117.jpg,unsafe,3,inflatable rescue boat operating on deeply flooded street
+train,Agq5MgMw6S0_0190.jpg,discard,2,"heavy TV graphic frame, no vehicle depth reference"
+train,fOTqcLhPnFY_0059.jpg,discard,3,split-screen news graphic with heavy banners
+train,ap9PQQgQ4Jk_0136.jpg,risky,3,"cars, autos, bikes moving through water covering lower tyres"
+train,wleotNBEVQ8_0036.jpg,unsafe,2,knee-deep rushing brown water around bus stop and pedestrians
+train,w3nECpqUbkE_0009.jpg,unsafe,1,"wide rippling water across road next to rubble, distant people"
+train,yK47QAp654I_0023.jpg,discard,3,blurry night water surface with no depth reference
+train,YB-0SPQqn_Y_0101.jpg,unsafe,2,tractor moving through deep water covering tyres on street
+train,w3nECpqUbkE_0000.jpg,unsafe,1,wide rippling floodwater near heavy rig and rubble pile
+train,PX0rEqRxbjU_0025.jpg,safe,2,"wet road with shallow puddle, moving bike tyres mostly dry"
+train,z1KA3vMGxaw_0052.jpg,unsafe,2,deep churning water across lane next to moving two-wheeler
+train,YB-0SPQqn_Y_0142.jpg,discard,3,reporter talking head blocking flooded road view
+train,w3nECpqUbkE_0015.jpg,unsafe,1,"wide rippling floodwater across road, people at far edge"
+train,Agq5MgMw6S0_0173.jpg,unsafe,2,two buses submerged near windshields inside flooded underpass
+train,8uaRKqAhOhc_0137.jpg,unsafe,2,"parked cars and truck in deep floodwater, men on ladder"
+train,4iFLYDt98MA_0072.jpg,discard,2,heavy TV text panel covering half frame
+train,ZNuM5y3eQsI_0051.jpg,safe,2,pedestrian underpass walkway with shallow puddle and raised bricks
+train,U34WQ_MFXl0_0145.jpg,discard,2,rippling muddy water with no vehicle or person reference
+train,hBe607nusRM_0093.jpg,unsafe,3,car submerged to hood with chest-deep rescuers in underpass
+train,YB-0SPQqn_Y_0073.jpg,discard,3,reporter talking head blocking flooded road view
+train,95N74K07Nao_0048.jpg,risky,3,"silver car and bus in water covering lower tyres, moving"
+train,9-InMauhLnk_0174.jpg,discard,3,three-panel TV news collage graphic
+train,95N74K07Nao_0034.jpg,risky,3,scooters and cars moving in water covering lower tyres
+train,o7EfokEbYTE_0017.jpg,unsafe,3,tractor submerged past tyres and people wading in underpass
+train,9-InMauhLnk_0161.jpg,discard,3,three-panel TV news collage graphic
+train,w3nECpqUbkE_0007.jpg,unsafe,1,"wide rippling floodwater next to rubble, distant people"
+train,wleotNBEVQ8_0128.jpg,unsafe,2,fast-flowing muddy water with waves around pedestrians
+train,fOTqcLhPnFY_0117.jpg,risky,2,two-wheeler riding through dark standing water in underpass
+train,U34WQ_MFXl0_0059.jpg,safe,1,"left lane clear with bus and car, water separated by fence"
+train,_prmFoHiOcg_0266.jpg,discard,3,split-screen news graphic with reporter holding umbrella
+train,o7EfokEbYTE_0007.jpg,unsafe,3,submerged tractor trailer behind barrier in flooded underpass
+train,4iFLYDt98MA_0044.jpg,unsafe,2,bus submerged up to windshield inside flooded underpass
+train,YB-0SPQqn_Y_0064.jpg,discard,3,reporter talking head blocking flooded road view
+train,Agq5MgMw6S0_0117.jpg,discard,2,"heavy TV graphic frame around pillar, no vehicle reference"
+train,Agq5MgMw6S0_0147.jpg,discard,2,"heavy TV graphic frame around pillar, no vehicle reference"
+train,wleotNBEVQ8_0131.jpg,unsafe,2,fast-flowing muddy water with waves around pedestrians
+train,95N74K07Nao_0031.jpg,risky,3,yellow bus and van moving in water covering lower tyres
+train,U34WQ_MFXl0_0133.jpg,unsafe,2,two JCBs operating in wide deep water under flyover
+train,-PrR9GypLTE_0066.jpg,risky,2,man wading ankle-knee deep beside flooded lane
+train,Agq5MgMw6S0_0135.jpg,discard,3,blurry heavy TV graphic frame with no depth reference
+train,95N74K07Nao_0017.jpg,risky,3,scooter and van driving in water covering lower tyres
+train,_uOIZ8MroTo_0029.jpg,unsafe,2,pedestrians wading knee-deep in brown flooded street
+train,yK47QAp654I_0046.jpg,discard,3,blurry night water surface with no vehicle reference
+train,-PrR9GypLTE_0084.jpg,discard,3,"indoor flooded gate entryway, not a road scene"
+train,z1KA3vMGxaw_0058.jpg,unsafe,2,deep churning water across lane next to moving two-wheeler
+train,4iFLYDt98MA_0050.jpg,unsafe,2,bus submerged up to windshield inside flooded underpass
+train,95N74K07Nao_0016.jpg,risky,3,"scooter, van, buses moving in water covering lower tyres"
+train,yK47QAp654I_0035.jpg,discard,3,"blurry dark water under flyover, no vehicle reference"
+train,U34WQ_MFXl0_0168.jpg,discard,2,"muddy rushing water next to JCB arm, no wheel visible"
+train,-PrR9GypLTE_0041.jpg,unsafe,3,white car water covers above middle of tyres and bumper
+train,4iFLYDt98MA_0107.jpg,discard,2,"heavy TV text panel covering half frame, no clear depth"
+train,U34WQ_MFXl0_0065.jpg,unsafe,2,water covers rear bumper and wheels of passing bus
+train,-PrR9GypLTE_0101.jpg,discard,3,"indoor flooded living room floor, not a road scene"
+train,w3nECpqUbkE_0028.jpg,unsafe,1,"wide rippling floodwater under flyover, people at far edge"
+test,22HSC2Z62cI_0034.jpg,unsafe,3,car submerged up to roof in deeply flooded underpass
+test,22HSC2Z62cI_0009.jpg,unsafe,3,"car submerged up to roof in flooded underpass, JCB present"
+test,P1tZCUBmPHI_0207.jpg,discard,3,heavy news weather graphic around dry cleaning crew
+test,ucZLixqRhH8_0158.jpg,unsafe,2,water above middle of car wheels and scooter footrest
+test,wEI_7tVZ59k_0014.jpg,risky,2,truck and car driving in water covering lower tyres at night
+test,orA32zEx9W4_0100.jpg,unsafe,3,buses deeply submerged near windshields in flooded road
+test,ucZLixqRhH8_0044.jpg,risky,2,SUVs driving through water covering lower tyres on curve
+test,ucZLixqRhH8_0207.jpg,discard,3,"people on green lawn median, road barely visible"
+test,22HSC2Z62cI_0018.jpg,unsafe,3,car submerged up to roof in deeply flooded underpass
+test,orA32zEx9W4_0047.jpg,unsafe,3,car submerged up to roof in muddy floodwater
+test,ucZLixqRhH8_0102.jpg,unsafe,3,water covers footrest and engine area of three scooters
+test,ucZLixqRhH8_0127.jpg,unsafe,2,car submerged up to hood in flooded road
+test,22HSC2Z62cI_0011.jpg,unsafe,3,"car submerged up to roof in flooded underpass, JCB present"
+test,orA32zEx9W4_0051.jpg,unsafe,3,white car and van submerged past hoods and windows
+test,orA32zEx9W4_0073.jpg,unsafe,3,bus submerged up to window line in deep brown water
+test,22HSC2Z62cI_0008.jpg,unsafe,3,"car submerged up to roof in flooded underpass, JCB present"
+test,ucZLixqRhH8_0216.jpg,unsafe,3,silver sedan water above bumper and middle of wheels
+test,uSYdqMFmAwY_0104.jpg,discard,3,news split-screen with talking head and ladder rescue
+test,22HSC2Z62cI_0035.jpg,unsafe,3,car submerged up to roof in deeply flooded underpass
+test,wEI_7tVZ59k_0005.jpg,risky,2,truck and car moving in water covering lower tyres
+test,wEI_7tVZ59k_0037.jpg,risky,2,rippling water across lane with cars moving at night
+test,22HSC2Z62cI_0031.jpg,unsafe,3,car submerged up to roof in deeply flooded underpass
+test,wEI_7tVZ59k_0007.jpg,risky,2,"truck, white car and dark car moving in standing water"
+test,22HSC2Z62cI_0005.jpg,unsafe,3,"car submerged up to roof in flooded underpass, JCB present"
+test,P1tZCUBmPHI_0195.jpg,discard,3,heavy news weather graphic around algae-filled underpass
+test,orA32zEx9W4_0050.jpg,unsafe,3,buses submerged above wheel tops in brown floodwater
+test,P1tZCUBmPHI_0188.jpg,discard,3,heavy news weather collage graphic of weed-filled underpass
+test,ucZLixqRhH8_0017.jpg,unsafe,2,white sedan water reaches bumper and covers lower wheels
+test,wEI_7tVZ59k_0043.jpg,risky,2,traffic moving through rippling floodwater under flyover at night
+test,orA32zEx9W4_0084.jpg,unsafe,3,white car and van submerged past hoods and windows
+test,uSYdqMFmAwY_0125.jpg,discard,3,news split-screen with talking head and life-jacket rescue
+test,wEI_7tVZ59k_0024.jpg,risky,2,truck and car moving through wide standing water at night
+test,ucZLixqRhH8_0130.jpg,unsafe,2,water reaches above middle of wheels of maroon and silver cars
+test,wEI_7tVZ59k_0022.jpg,risky,2,truck and car moving through standing water at night
+test,wEI_7tVZ59k_0031.jpg,risky,2,truck and car driving in rippling floodwater under flyover
+test,ucZLixqRhH8_0133.jpg,unsafe,3,water covers above middle of wheels of both cars
+test,orA32zEx9W4_0086.jpg,unsafe,3,white car and van submerged past hoods and windows
+test,wEI_7tVZ59k_0038.jpg,risky,2,rippling water across lane with distant traffic moving
+test,orA32zEx9W4_0064.jpg,unsafe,3,yellow bus and black van submerged up to windows
+test,cCGG7onOvis_0008.jpg,discard,2,"elevated balcony view of flooded street, no vehicle reference"
+test,P1tZCUBmPHI_0200.jpg,discard,3,heavy news weather graphic around dry cleaning crew
+test,uSYdqMFmAwY_0116.jpg,discard,3,news split-screen with talking head and ladder rescue
+test,22HSC2Z62cI_0000.jpg,unsafe,3,"car submerged up to roof in flooded underpass, JCB present"
+test,uSYdqMFmAwY_0028.jpg,discard,3,dirty water close-up with trash and no depth reference
+test,P1tZCUBmPHI_0208.jpg,discard,3,heavy news weather graphic around dry cleaning crew
+test,orA32zEx9W4_0055.jpg,unsafe,3,white car submerged up to roof in deep muddy water
+test,orA32zEx9W4_0087.jpg,unsafe,3,white van submerged up to windows in deep muddy water
+test,wEI_7tVZ59k_0027.jpg,risky,2,truck and car moving through rippling water at night
+test,wEI_7tVZ59k_0002.jpg,risky,2,"car, truck, scooter moving in water covering lower tyres"
+test,uSYdqMFmAwY_0120.jpg,discard,3,news split-screen with talking head and life-jacket rescue
+test,ucZLixqRhH8_0115.jpg,unsafe,3,white sedan water past middle of wheels and bumper
+test,ucZLixqRhH8_0160.jpg,unsafe,2,water above middle of car wheels and scooter footrest
+test,uSYdqMFmAwY_0103.jpg,discard,3,news split-screen with talking head and ladder rescue
+test,wEI_7tVZ59k_0028.jpg,risky,2,truck and car moving through rippling water at night
+test,ucZLixqRhH8_0162.jpg,unsafe,3,scooter being pushed through deep water covering footrest
+test,ucZLixqRhH8_0141.jpg,unsafe,3,stalled maroon car being pushed in deep water
+test,wEI_7tVZ59k_0025.jpg,risky,2,truck and car moving through rippling water at night
+test,orA32zEx9W4_0053.jpg,unsafe,3,white van and car submerged past hoods and windows
+test,cCGG7onOvis_0057.jpg,discard,2,flooded lane with no vehicle or person depth reference
+test,uSYdqMFmAwY_0029.jpg,unsafe,3,white SUV submerged up to windows in underpass
+test,ucZLixqRhH8_0198.jpg,unsafe,3,white car submerged past bumper and wheel tops
+test,wEI_7tVZ59k_0020.jpg,risky,2,truck and car moving through standing water at night
+test,wEI_7tVZ59k_0041.jpg,risky,2,rippling water across lane with distant traffic moving
+test,P1tZCUBmPHI_0197.jpg,discard,3,heavy news weather graphic around dry cleaning crew
+test,cCGG7onOvis_0023.jpg,discard,2,"elevated balcony view of flooded street, no vehicle reference"
+test,orA32zEx9W4_0091.jpg,unsafe,3,white utility van submerged up to windows in deep water
+test,orA32zEx9W4_0082.jpg,unsafe,3,yellow bus submerged up to window line in brown water
+test,22HSC2Z62cI_0015.jpg,unsafe,3,"car submerged up to roof in flooded underpass, JCB present"
+test,uSYdqMFmAwY_0084.jpg,discard,3,news split-screen with talking head and submerged SUV
+test,orA32zEx9W4_0056.jpg,unsafe,3,white utility van submerged up to windows in deep water
+test,cCGG7onOvis_0021.jpg,discard,2,"flooded residential lane from balcony, no vehicle reference"
+test,wEI_7tVZ59k_0016.jpg,risky,2,truck and car moving through standing water at night
+test,ucZLixqRhH8_0159.jpg,unsafe,2,water above middle of car wheels and scooter footrest
+test,wEI_7tVZ59k_0035.jpg,risky,2,rippling water across lane with distant traffic moving
+test,22HSC2Z62cI_0033.jpg,unsafe,3,car submerged up to roof in deeply flooded underpass
+test,orA32zEx9W4_0107.jpg,unsafe,3,bus submerged to window line and car roof barely visible
+test,wEI_7tVZ59k_0019.jpg,risky,2,truck and car moving through standing water at night
+test,wEI_7tVZ59k_0033.jpg,risky,2,rippling water across lane with distant traffic moving
+test,ucZLixqRhH8_0204.jpg,unsafe,2,silver car splashing in deep water covering tyres and bumper
+test,ucZLixqRhH8_0042.jpg,unsafe,3,orange car water up to bumper in churning flooded road
